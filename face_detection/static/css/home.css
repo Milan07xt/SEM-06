@@ -5,18 +5,18 @@
 }
 
 :root {
-    --primary-color: #667eea;
-    --secondary-color: #764ba2;
-    --accent-color: #00d084;
-    --text-color: #333;
-    --light-bg: #f8f9fc;
+    --primary-color: #4f46e5;
+    --secondary-color: #6366f1;
+    --accent-color: #10b981;
+    --text-color: #0f172a;
+    --light-bg: #f8fafc;
     --white: #ffffff;
-    --shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
-    --transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    --shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
     line-height: 1.6;
     color: var(--text-color);
     background-color: var(--light-bg);
@@ -25,14 +25,17 @@ body {
 
 /* Navigation Bar */
 .navbar {
-    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid #e2e8f0;
     width: 100%;
-    min-height: 96px;
-    padding: 0.65rem 0;
+    min-height: 68px;
+    padding: 0.4rem 0;
     position: sticky;
     top: 0;
     z-index: 100;
-    box-shadow: var(--shadow);
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
 }
 
 .navbar-container {
