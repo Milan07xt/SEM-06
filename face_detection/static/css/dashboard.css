@@ -1,21 +1,248 @@
-/* Dashboard Overview - Cyber-Slate Glassmorphism */
+/* Modern Stylish Dashboard Styles */
 
-.dashboard-container {
-    max-width: 1200px;
-    margin: 36px auto;
-    padding: 36px;
-    background: rgba(15, 23, 42, 0.72);
-    backdrop-filter: blur(18px);
-    -webkit-backdrop-filter: blur(18px);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 24px;
-    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
-    animation: fadeUpIn 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+.dashboard-theme {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 15% 18%, rgba(255, 120, 80, 0.16), transparent 32%),
+        radial-gradient(circle at 78% 12%, rgba(94, 163, 255, 0.14), transparent 35%),
+        linear-gradient(135deg, #0c1428 0%, #0f1426 45%, #1c0f1e 100%);
+    position: relative;
+    overflow-x: hidden;
+    color: #e8ecf7;
 }
 
-.dashboard-header,
-.dashboard-title {
-    color: #f8fafc;
+.dashboard-theme::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+        linear-gradient(30deg, rgba(255, 255, 255, 0.06) 12%, transparent 12.5%, transparent 87%, rgba(255, 255, 255, 0.06) 87.5%, rgba(255, 255, 255, 0.06)),
+        linear-gradient(150deg, rgba(255, 255, 255, 0.06) 12%, transparent 12.5%, transparent 87%, rgba(255, 255, 255, 0.06) 87.5%, rgba(255, 255, 255, 0.06)),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.04) 2%, transparent 2.5%, transparent 97.5%, rgba(255, 255, 255, 0.04) 98%);
+    background-size: 80px 140px;
+    background-position: 0 0, 0 0, 0 0;
+    opacity: 0.18;
+    pointer-events: none;
+    mix-blend-mode: screen;
+    z-index: 0;
+}
+
+.dashboard-theme::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(120% 120% at 50% 0%, rgba(255, 120, 80, 0.12), transparent 55%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.dashboard-theme .container,
+.dashboard-theme .content,
+.dashboard-theme .dashboard-section {
+    position: relative;
+    z-index: 1;
+}
+
+.dashboard-theme .content {
+    background: linear-gradient(145deg, rgba(12, 18, 36, 0.82), rgba(18, 12, 28, 0.78));
+    border: 1px solid rgba(255, 120, 80, 0.16);
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* Statistics Cards - Modern Gradient Design */
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.stat-card {
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.15) 0%, rgba(168, 85, 247, 0.15) 100%);
+    border: 2px solid rgba(0, 212, 255, 0.4);
+    color: #1f2937;
+    padding: 32px;
+    border-radius: 18px;
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.3), 0 10px 35px rgba(0, 0, 0, 0.08);
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    backdrop-filter: blur(10px);
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    cursor: pointer;
+}
+
+.stat-card-link:focus-visible {
+    outline: 3px solid rgba(0, 212, 255, 0.8);
+    outline-offset: 4px;
+}
+
+.stat-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(0, 212, 255, 0.15) 0%, transparent 70%);
+    transition: all 0.6s ease;
+    pointer-events: none;
+}
+
+.stat-card:hover {
+    transform: translateY(-12px) scale(1.02);
+    border-color: rgba(0, 212, 255, 0.8);
+    box-shadow: 0 0 30px rgba(0, 212, 255, 0.6), 0 20px 50px rgba(0, 212, 255, 0.2);
+}
+
+.stat-card:nth-child(1) {
+    border-color: rgba(102, 126, 234, 0.5);
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.12) 0%, rgba(102, 126, 234, 0.06) 100%);
+}
+
+.stat-card:nth-child(1):hover {
+    box-shadow: 0 0 30px rgba(102, 126, 234, 0.6), 0 20px 50px rgba(102, 126, 234, 0.25);
+    border-color: rgba(102, 126, 234, 0.8);
+}
+
+.stat-card:nth-child(2) {
+    border-color: rgba(244, 114, 182, 0.5);
+    background: linear-gradient(135deg, rgba(244, 114, 182, 0.12) 0%, rgba(244, 114, 182, 0.06) 100%);
+}
+
+.stat-card:nth-child(2):hover {
+    box-shadow: 0 0 30px rgba(244, 114, 182, 0.6), 0 20px 50px rgba(244, 114, 182, 0.25);
+    border-color: rgba(244, 114, 182, 0.8);
+}
+
+.stat-card:nth-child(3) {
+    border-color: rgba(59, 130, 246, 0.5);
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.12) 0%, rgba(59, 130, 246, 0.06) 100%);
+}
+
+.stat-card:nth-child(3):hover {
+    box-shadow: 0 0 30px rgba(59, 130, 246, 0.6), 0 20px 50px rgba(59, 130, 246, 0.25);
+    border-color: rgba(59, 130, 246, 0.8);
+}
+
+.stat-card:nth-child(4) {
+    border-color: rgba(16, 185, 129, 0.5);
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.12) 0%, rgba(16, 185, 129, 0.06) 100%);
+}
+
+.stat-card:nth-child(4):hover {
+    box-shadow: 0 0 30px rgba(16, 185, 129, 0.6), 0 20px 50px rgba(16, 185, 129, 0.25);
+    border-color: rgba(16, 185, 129, 0.8);
+}
+
+.stat-icon {
+    font-size: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, rgba(168, 85, 247, 0.3) 0%, rgba(99, 102, 241, 0.3) 100%);
+    border: 2px solid rgba(168, 85, 247, 0.4);
+    border-radius: 16px;
+    flex-shrink: 0;
+    backdrop-filter: blur(10px);
+    transition: all 0.4s ease;
+}
+
+.stat-card:hover .stat-icon {
+    transform: rotate(12deg) scale(1.1);
+    background: linear-gradient(135deg, rgba(168, 85, 247, 0.5) 0%, rgba(99, 102, 241, 0.5) 100%);
+}
+
+/* Clickable stat card */
+.stat-card.clickable {
+    cursor: pointer;
+}
+
+.stat-card.clickable:hover {
+    transform: translateY(-12px) scale(1.05);
+    border-color: rgba(244, 114, 182, 0.9);
+    box-shadow: 0 0 35px rgba(244, 114, 182, 0.7), 0 20px 55px rgba(244, 114, 182, 0.3);
+}
+
+.stat-card.clickable:active {
+    transform: translateY(-8px) scale(1.02);
+}
+
+.stat-content {
+    flex: 1;
+    z-index: 1;
+}
+
+.stat-label {
+    font-size: 0.95rem;
+    opacity: 0.85;
+    margin: 0;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: #6b7280;
+}
+
+.stat-value {
+    font-size: 2.5rem;
+    font-weight: 900;
+    margin: 8px 0 0 0;
+    letter-spacing: -1px;
+    background: linear-gradient(135deg, #6366f1 0%, #ec4899 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.stat-value.status-active {
+    color: #10b981;
+    font-size: 1rem;
+    background: none;
+    -webkit-text-fill-color: #10b981;
+}
+
+/* Charts Container */
+.charts-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin: 40px 0;
+}
+
+.chart-box {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(240, 240, 255, 0.95) 100%);
+    padding: 28px;
+    border-radius: 16px;
+    border: 2px solid rgba(0, 212, 255, 0.3);
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.3), 0 10px 35px rgba(0, 0, 0, 0.08);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.chart-box:hover {
+    box-shadow: 0 0 30px rgba(0, 212, 255, 0.6), 0 15px 45px rgba(0, 0, 0, 0.12);
+    transform: translateY(-4px);
+    border-color: rgba(0, 212, 255, 0.6);
+}
+
+.chart-box h3 {
+    color: #00d4ff;
+    margin-bottom: 20px;
+    font-size: 1.25rem;
     font-weight: 800;
     letter-spacing: -0.02em;
     margin-bottom: 28px;
@@ -103,8 +330,15 @@
 }
 
 @keyframes fadeUpIn {
-    from { opacity: 0; transform: translateY(18px); }
-    to { opacity: 1; transform: translateY(0); }
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 @media (max-width: 768px) {
