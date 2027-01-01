@@ -3,12 +3,11 @@
 .dashboard-header {
     margin-bottom: 30px;
     text-align: center;
-    background: linear-gradient(135deg, rgba(255, 255, 255, 0.15) 0%, rgba(255, 255, 255, 0.05) 100%);
-    backdrop-filter: blur(10px);
+    background: #ffffff !important;
     border-radius: 20px;
     padding: 25px;
-    border: 2px solid rgba(255, 255, 255, 0.2);
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e2e8f0 !important;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
 }
 
 .dashboard-header h2 {

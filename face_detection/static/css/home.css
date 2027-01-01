@@ -17,7 +17,7 @@
 
 html,
 body {
-    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.6;
     color: #0f172a !important;
     background-color: #f8fafc !important;
@@ -84,7 +84,7 @@ body {
 }
 
 .brand-text {
-    background: linear-gradient(135deg, #0f172a 0%, #4f46e5 100%) !important;
+    background: linear-gradient(135deg, #0f172a 0%, #6d28d9 100%) !important;
     -webkit-background-clip: text !important;
     -webkit-text-fill-color: transparent !important;
     background-clip: text !important;
@@ -122,9 +122,9 @@ body {
 
 .nav-link.active {
     color: #ffffff !important;
-    background: linear-gradient(135deg, #4f46e5, #0891b2) !important;
+    background: linear-gradient(135deg, #6d28d9, #7c3aed) !important;
     border-color: transparent !important;
-    box-shadow: 0 4px 14px rgba(79, 70, 229, 0.28);
+    box-shadow: 0 4px 14px rgba(109, 40, 217, 0.28);
 }
 
 /* Hero Section */
@@ -150,7 +150,7 @@ body {
     line-height: 1.12;
     letter-spacing: -0.03em;
     margin-bottom: 20px;
-    background: linear-gradient(135deg, #0f172a 0%, #4f46e5 55%, #0891b2 100%);
+    background: linear-gradient(135deg, #0f172a 0%, #6d28d9 60%, #7c3aed 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;

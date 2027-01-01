@@ -6,11 +6,11 @@
 
 body {
     font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #f8fafc !important;
+    background-color: #050816 !important;
     background-image:
-        radial-gradient(circle at 12% 18%, rgba(79, 70, 229, 0.06), transparent 36%),
-        radial-gradient(circle at 86% 24%, rgba(8, 145, 178, 0.06), transparent 34%) !important;
-    color: #0f172a !important;
+        radial-gradient(circle at 15% 20%, rgba(124, 58, 237, 0.18), transparent 38%),
+        radial-gradient(circle at 85% 25%, rgba(6, 182, 212, 0.16), transparent 36%) !important;
+    color: #f8fafc !important;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -25,17 +25,17 @@ body {
     flex-direction: column;
 }
 
-/* Unified Navbar (Clean White) */
+/* Unified Navbar (AI Vision Pro) */
 .navbar {
-    background: rgba(255, 255, 255, 0.92) !important;
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    border-bottom: 1px solid #e2e8f0;
+    background: rgba(5, 8, 22, 0.82) !important;
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-bottom: 1px solid rgba(56, 189, 248, 0.18);
     padding: 0.65rem 0;
     position: sticky;
     top: 0;
     z-index: 1000;
-    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
 }
 
 .navbar-container {
@@ -105,8 +105,8 @@ body {
 
 .navbar .nav-link.active {
     color: #ffffff !important;
-    background: linear-gradient(135deg, #4f46e5, #0891b2) !important;
-    box-shadow: 0 4px 14px rgba(79, 70, 229, 0.28);
+    background: linear-gradient(135deg, #6d28d9, #7c3aed) !important;
+    box-shadow: 0 4px 14px rgba(109, 40, 217, 0.28);
 }
 
 /* Header Styles */
