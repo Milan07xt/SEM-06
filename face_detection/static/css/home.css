@@ -19,20 +19,22 @@ html,
 body {
     font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.6;
-    color: #f8fafc !important;
-    background-color: #070b14 !important;
+    color: #0f172a !important;
+    background-color: #f8fafc !important;
     background-image:
-        radial-gradient(circle at 12% 18%, rgba(99, 102, 241, 0.16), transparent 36%),
-        radial-gradient(circle at 86% 24%, rgba(6, 182, 212, 0.14), transparent 34%),
-        radial-gradient(circle at 50% 80%, rgba(16, 185, 129, 0.1), transparent 40%) !important;
+        radial-gradient(circle at 12% 18%, rgba(79, 70, 229, 0.06), transparent 36%),
+        radial-gradient(circle at 86% 24%, rgba(8, 145, 178, 0.06), transparent 34%) !important;
     overflow-x: hidden;
 }
 
 /* Navigation Bar */
 .navbar {
-    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    background: rgba(255, 255, 255, 0.92) !important;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid #e2e8f0;
     width: 100%;
-    min-height: 96px;
+    min-height: 80px;
     padding: 0.65rem 0;
     position: sticky;
     top: 0;
@@ -82,10 +84,10 @@ body {
 }
 
 .brand-text {
-    background: linear-gradient(135deg, #f8fafc 0%, #38bdf8 55%, #818cf8 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+    background: linear-gradient(135deg, #0f172a 0%, #4f46e5 100%) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
 }
 
 .navbar-menu {
@@ -100,7 +102,7 @@ body {
 }
 
 .nav-link {
-    color: var(--text-muted);
+    color: #334155 !important;
     text-decoration: none;
     font-weight: 600;
     font-size: 0.94rem;
@@ -112,17 +114,17 @@ body {
 }
 
 .nav-link:hover {
-    color: var(--white);
-    background: rgba(255, 255, 255, 0.06);
-    border-color: var(--border-glass);
+    color: #0f172a !important;
+    background: #f1f5f9 !important;
+    border-color: #e2e8f0 !important;
     transform: translateY(-1px);
 }
 
 .nav-link.active {
-    color: var(--white);
-    background: linear-gradient(135deg, rgba(99, 102, 241, 0.28), rgba(6, 182, 212, 0.22));
-    border-color: rgba(99, 102, 241, 0.45);
-    box-shadow: 0 4px 16px rgba(99, 102, 241, 0.2);
+    color: #ffffff !important;
+    background: linear-gradient(135deg, #4f46e5, #0891b2) !important;
+    border-color: transparent !important;
+    box-shadow: 0 4px 14px rgba(79, 70, 229, 0.28);
 }
 
 /* Hero Section */
@@ -426,12 +428,12 @@ body {
 .feature-card h3 {
     font-size: 1.25rem;
     font-weight: 700;
-    color: var(--white);
+    color: #0f172a !important;
     margin-bottom: 10px;
 }
 
 .feature-card p {
-    color: var(--text-muted);
+    color: #475569 !important;
     font-size: 0.96rem;
     line-height: 1.65;
 }
@@ -489,14 +491,14 @@ body {
 
 .step h3,
 .step-card h3 {
-    color: var(--white);
+    color: #0f172a !important;
     font-size: 1.15rem;
     margin-bottom: 10px;
 }
 
 .step p,
 .step-card p {
-    color: var(--text-muted);
+    color: #475569 !important;
     font-size: 0.93rem;
 }
 
@@ -513,12 +515,12 @@ body {
 
 .stat-card,
 .stat-box {
-    background: linear-gradient(145deg, rgba(15, 23, 42, 0.8), rgba(30, 41, 59, 0.55));
-    border: 1px solid var(--border-glass);
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
     border-radius: 18px;
     padding: 28px 20px;
     text-align: center;
-    backdrop-filter: blur(14px);
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
     transition: var(--transition);
 }
 

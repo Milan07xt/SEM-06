@@ -76,32 +76,37 @@ body {
 }
 
 .brand-text {
-    background: linear-gradient(135deg, #ffffff, #e0e0e0);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+    background: linear-gradient(135deg, #0f172a 0%, #4f46e5 100%) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
 }
 
 .navbar-menu {
     display: flex;
-    gap: 30px;
+    gap: 12px;
     flex-wrap: wrap;
 }
 
 .navbar .nav-link {
-    color: rgba(255, 255, 255, 0.9);
+    color: #334155 !important;
     text-decoration: none;
     font-weight: 600;
-    transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
-    padding: 8px 12px;
-    border-radius: 6px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    padding: 8px 14px;
+    border-radius: 10px;
 }
 
-.navbar .nav-link:hover,
+.navbar .nav-link:hover {
+    color: #0f172a !important;
+    background: #f1f5f9 !important;
+    transform: translateY(-1px);
+}
+
 .navbar .nav-link.active {
-    color: #ffffff;
-    background: rgba(255, 255, 255, 0.2);
-    transform: translateY(-2px);
+    color: #ffffff !important;
+    background: linear-gradient(135deg, #4f46e5, #0891b2) !important;
+    box-shadow: 0 4px 14px rgba(79, 70, 229, 0.28);
 }
 
 /* Header Styles */
